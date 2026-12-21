@@ -8,8 +8,9 @@
 
 .sidebar{
     background-color:rgb(171, 162, 162);
-    width: 434px;
-    height: 100vh;
+    width: 260px;
+    flex-shrink: 0;
+    min-height: 100vh;
     font-family: 'Fira Sans Condensed', sans-serif;
 }
 .sidebar nav{
@@ -26,7 +27,8 @@
 }
 .main{
     /* background-color: yellow; */
-    width: 85vw;
+    flex: 1;
+    min-width: 0;
 }
 .containor{
     display: flex;
@@ -34,8 +36,8 @@
 .infocontainor{
     /* background-color: red; */
     height: 58vh;
-    width: 80vw;
-    margin: 144px auto;
+    margin: 144px 40px;
+    gap: 30px;
     display: flex;
     justify-content: space-around;
 }
@@ -53,7 +55,7 @@
     font-family: 'Fira Sans Condensed', sans-serif;
 }
 .about{
-    font-size: 40px;
+    font-size: 30px;
 }
 .moreabout{
     font-size: 20px;
@@ -90,6 +92,33 @@
 }
 .aboutme{
     margin: 22px;
+    max-width: 900px;
+    font-family: 'Fira Sans Condensed', sans-serif;
+    font-size: 20px;
+}
+.aboutme h1{
+    margin: 12px 0 14px;
+}
+.aboutme h2{
+    margin: 24px 0 8px;
+}
+.aboutme p{
+    margin: 4px 0;
+}
+.aboutme ul{
+    margin: 8px 0 28px 24px;
+}
+.aboutme li{
+    margin: 10px 0;
+}
+.aboutme a, .contact1 a{
+    color: dodgerblue;
+}
+.contact1 h1{
+    margin: 45px 23px 0;
+}
+.contact1 li{
+    margin: 14px 0 14px 20px;
 }
 /* .aboutme h1, h2{
     margin: 22px;
