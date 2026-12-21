@@ -3,45 +3,93 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nitish Kumar - IT Process Coordinator | Full Stack Developer</title>
+    <title>Nitish Kumar | IT Process Coordinator &amp; Full Stack Developer</title>
+    <meta name="description" content="Nitish Kumar, IT Process Coordinator at Huntin Organics and full stack developer (React, Node.js, Java, Oracle SQL). Experience, skills, projects and contact." />
+    <meta name="theme-color" content="#0f172a" />
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nitish Kumar | IT Process Coordinator &amp; Full Stack Developer" />
+    <meta property="og:description" content="Nitish Kumar, IT Process Coordinator at Huntin Organics and full stack developer (React, Node.js, Java, Oracle SQL). Experience, skills, projects and contact." />
+    <meta property="og:url" content="https://nitishkumaraashu.github.io/My-Portfolio/" />
+    <meta property="og:image" content="https://nitishkumaraashu.github.io/My-Portfolio/img/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="containor">
-      <div class="sidebar">
-        <nav>
-          <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="pages/intro.html">My Intro</a></li>
-            <li><a href="pages/services.html">Services &amp; Projects</a></li>
-            <li><a href="pages/contact.html">Contact Me</a></li>
+    <div class="layout">
+      <header class="sidebar">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">NK</span>
+          <span>
+            <span class="brand-name">Nitish Kumar</span>
+            <span class="brand-role">IT Process Coordinator</span>
+          </span>
+        </a>
+        <nav aria-label="Main">
+          <ul class="nav">
+            <li><a href="index.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#home"></use></svg>Home</a></li>
+            <li><a href="pages/intro.html"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#user"></use></svg>My Intro</a></li>
+            <li><a href="pages/services.html"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#briefcase"></use></svg>Services &amp; Projects</a></li>
+            <li><a href="pages/contact.html"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#mail"></use></svg>Contact Me</a></li>
           </ul>
         </nav>
-      </div>
-      <div class="main">
-        <div class="infocontainor">
-          <div class="devinfo">
-            <div class="hello">Hi I am</div>
-            <div class="name">Nitish Kumar</div>
-            <div class="about">IT Process Coordinator | Full Stack Developer</div>
-            <div class="moreabout">
-              IT Process Coordinator at Huntin Organics, working on IT service
-              management, SOPs, process documentation and stakeholder
-              coordination. Alongside, I build web applications with HTML,
-              CSS, JavaScript, React.js, Node.js, Core Java and Oracle SQL.
-            </div>
-            <div class="button">
-              <a href="img/Nitish Kumar cv.pdf" target="_blank">
-                <button>Download CV</button></a
-              >
-              <a href="pages/contact.html"
-                ><button>Contact Me</button></a
-              >
-            </div>
+        <div class="sidebar-foot">
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/nitish-kumar-aashu" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#linkedin"></use></svg></a>
+            <a href="https://github.com/nitishkumaraashu" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#github"></use></svg></a>
+            <a href="mailto:nitishkumaraashu@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#mail"></use></svg></a>
           </div>
-          <div class="devpic"><img src="img/devpic.jpg" alt="Nitish Kumar" /></div>
+          <p class="sidebar-note"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#map-pin"></use></svg>Noida, India</p>
         </div>
-      </div>
+      </header>
+
+      <main class="main">
+        <div class="content">
+          <section class="hero">
+            <div>
+              <span class="eyebrow">Hi, I'm</span>
+              <h1>Nitish Kumar</h1>
+              <p class="hero-role">IT Process Coordinator &amp; Full Stack Developer</p>
+              <p class="hero-text">
+                IT Process Coordinator at Huntin Organics, working on IT service
+                management, SOPs, process documentation and stakeholder
+                coordination. Alongside, I build web applications with HTML,
+                CSS, JavaScript, React.js, Node.js, Core Java and Oracle SQL.
+              </p>
+              <div class="btn-row">
+                <a class="btn btn-primary" href="img/Nitish%20Kumar%20cv.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#download"></use></svg>Download CV</a>
+                <a class="btn btn-outline" href="pages/contact.html"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#mail"></use></svg>Contact Me</a>
+              </div>
+            </div>
+            <div class="hero-photo">
+              <img src="img/profile.jpg" alt="Nitish Kumar" width="960" height="1090" />
+            </div>
+          </section>
+
+          <section class="facts" aria-label="Quick facts">
+            <div class="fact">
+              <div class="fact-label">Currently</div>
+              <div class="fact-value">IT Process Coordinator, Huntin Organics</div>
+            </div>
+            <div class="fact">
+              <div class="fact-label">Education</div>
+              <div class="fact-value">B.Tech, Electrical Engineering · CGPA 7.89</div>
+            </div>
+            <div class="fact">
+              <div class="fact-label">Training</div>
+              <div class="fact-value">Full Stack Development, QSpiders Noida</div>
+            </div>
+          </section>
+        </div>
+        <footer class="footer">
+          <span>Designed and built by Nitish Kumar</span>
+          <span>HTML &amp; CSS · Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener">GitHub Pages</a></span>
+        </footer>
+      </main>
     </div>
   </body>
 </html>
